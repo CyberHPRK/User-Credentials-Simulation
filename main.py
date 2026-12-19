@@ -32,6 +32,7 @@ while True:
             print(f"Password: {user.pwd}", end="\n\n")
         # Delete user
         case 4:
+            # Safety mechanism
             choice_delete = input("\nAre you sure you want to delete your user?(y/N): ")
             if choice_delete == "Y" or choice_delete == 'y':
                 del user

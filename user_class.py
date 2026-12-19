@@ -27,9 +27,11 @@ def create_pwd() -> str:
     # Check password
     while True:
         pwd_check = input("Enter your password again: ")
+        # Input nothing
         if not pwd_check:
             print("Please re-enter your password")
             continue
+        # Password doublechecking
         if pwd_check != pwd_input:
             print("Wrong password, please re-enter your password")
             continue
@@ -64,6 +66,7 @@ def login_pwd() -> str:
     # Input password
     while True:
         pwd_input = input("Enter your password: ")
+        # Input nothing
         if not pwd_input:
             print("Please enter your password")
             continue

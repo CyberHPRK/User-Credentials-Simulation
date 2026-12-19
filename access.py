@@ -10,8 +10,10 @@ def change_username() -> User:
             print("Please enter a valid username")
             continue
         break
+    # Retrieve the current user credentials
     user = load_from_db()
     user.name = name_input
+    # Update the database
     change_db(user)
     print("Username changed", end="\n\n")
     return user
@@ -26,22 +28,28 @@ def change_pwd() -> User:
         break
     # Check password
     while True:
+        # Input nothing
         pwd_check = input("Enter your new password again: ")
         if not pwd_check:
             print("Please re-enter your new password")
             continue
+        # Password doublechecking
         if pwd_check != pwd_input:
             print("Wrong password, please re-enter your password")
             continue
         break
+    # Retrieve the current user credentials
     user = load_from_db()
     user.pwd = pwd_input
+    # Update the database
     change_db(user)
     print("Password changed", end="\n\n")
     return user
 
 def delete_user():
+    # Access the current python file
     BASE_DIR = Path(__file__).resolve().parent
+    # Access the database
     db_path = BASE_DIR / "database.txt"
     db_path.write_text("", encoding="utf-8")
 
