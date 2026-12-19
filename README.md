@@ -1,5 +1,5 @@
 # User-Credentials-Simulation
-A simple way to simulate how a user or an account works and to experiment with credentials
+A simple way to simulate how a user or an account works, specifically for this project, the process of gaining and maintaining access, and to to experiment with credentials
 
 # Instructions
 Step 1: Getting it on your computer
