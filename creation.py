@@ -6,7 +6,7 @@ print("=============================================================")
 print("                        USER CREATION                        ")
 print("=============================================================", end="\n\n")
 
-# Registration
+# Credentials
 # Create username
 name_input = create_username()
 # Create password
