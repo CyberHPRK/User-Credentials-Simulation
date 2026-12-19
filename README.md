@@ -5,17 +5,12 @@ A simple way to simulate how a user or an account works and to experiment with c
 Step 1: Getting it on your computer
     + In your terminal, paste the commands below and click enter:
         git clone <repo_link>
-    + After this, you must go into the directory where you cloned it either through a
-    CLI(Command Line Interface) or GUI(Graphical User Interface).
+    + After this, you must go into the directory where you cloned it either through a CLI(Command Line Interface) or GUI(Graphical User Interface).
 Step 2: Setting up a user
-    + Once you are in the directory, you must first create a user in order to be able
-    to log in.
+    + Once you are in the directory, you must first create a user in order to be able to log in.
     + In your terminal, paste the command:
         python creation.py
-    + You will be asked to create a username and its password but you can already log
-    in without having to manually set up a user first right after cloning because a
-    user named "admin" with the password "pwd" has already been set there for you by
-    default.
+    + You will be asked to create a username and its password but you can already log in without having to manually set up a user first right after cloning because a user named "admin" with the password "pwd" has already been set there for you by default.
 Step 3: User login
     + In your terminal, paste the command:
         python main.py
