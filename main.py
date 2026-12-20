@@ -47,4 +47,4 @@ while True:
         case _:
             print("Invalid choice", end="\n\n")
 
-print("\nSession Ended")
+print("\nSession Ended\n")
