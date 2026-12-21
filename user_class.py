@@ -86,8 +86,3 @@ def change_db(user_new: User):
     path = Path("database.txt")
     with path.open("w", encoding="utf-8") as f:
         f.write(f"{user_new.name},{user_new.pwd}\n")
-
-def clear_db():
-    path = Path("database.txt")
-    with path.open("w", encoding="utf-8") as f:
-        pass
